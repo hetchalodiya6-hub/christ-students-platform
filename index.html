@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Christ Students – Your Campus Companion</title>
+  <meta name="description" content="The ultimate unofficial student platform for CHRIST University. Notes, PYQs, timetables, hostel info, events and more – by students, for students."/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-graduation-cap"></i></span>
+      <span class="logo-text">Christ<span class="logo-accent">Students</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="notes.html">Notes</a></li>
+      <li><a href="pyq.html">PYQs</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="more.html">More ▾</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn-outline-sm">Login</a>
+      <a href="login.html#signup" class="btn-primary-sm">Sign Up</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+    <div class="grid-overlay"></div>
+    <div class="particles" id="particles"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fas fa-star"></i> Made by Students, For Students</div>
+    <h1 class="hero-title">Your Ultimate <span class="gradient-text">Campus Companion</span> at CHRIST</h1>
+    <p class="hero-sub">Notes · PYQs · Events · Community · Placements · Hostel Info — all in one place.</p>
+    <div class="hero-search-box">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" id="heroSearch" placeholder="Search notes, PYQs, events, courses…"/>
+      <button class="search-btn" onclick="handleSearch()">Search</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="2400">0</span><span class="stat-label">Students</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="850">0</span><span class="stat-label">Notes Shared</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="320">0</span><span class="stat-label">PYQs</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="48">0</span><span class="stat-label">Events</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint"><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- FEATURES -->
+<section class="section features-section" id="features">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Everything You Need</span>
+      <h2>One Platform. <span class="gradient-text">Endless Resources.</span></h2>
+      <p>All the tools and information a CHRIST student needs — curated by fellow students.</p>
+    </div>
+    <div class="features-grid">
+      <a href="notes.html" class="feature-card" data-delay="0"><div class="card-icon purple"><i class="fas fa-book-open"></i></div><h3>Notes Sharing</h3><p>Access and share handwritten & digital notes for all courses and semesters.</p><span class="card-link">Browse Notes <i class="fas fa-arrow-right"></i></span></a>
+      <a href="pyq.html" class="feature-card" data-delay="100"><div class="card-icon blue"><i class="fas fa-file-alt"></i></div><h3>Previous Year Papers</h3><p>Solve past exam papers to crack your internals and semester exams with confidence.</p><span class="card-link">View PYQs <i class="fas fa-arrow-right"></i></span></a>
+      <a href="timetable.html" class="feature-card" data-delay="200"><div class="card-icon pink"><i class="fas fa-calendar-alt"></i></div><h3>Timetable & Exams</h3><p>Never miss a class or exam. Stay updated with the latest schedules and announcements.</p><span class="card-link">View Schedule <i class="fas fa-arrow-right"></i></span></a>
+      <a href="more.html#fresher" class="feature-card" data-delay="300"><div class="card-icon green"><i class="fas fa-user-graduate"></i></div><h3>Fresher Guidance</h3><p>Brand new to CHRIST? Get tips, guides, and advice from seniors who've been there.</p><span class="card-link">Get Started <i class="fas fa-arrow-right"></i></span></a>
+      <a href="more.html#hostel" class="feature-card" data-delay="400"><div class="card-icon orange"><i class="fas fa-home"></i></div><h3>Hostel & PG Info</h3><p>Find the best hostels, PGs, and accommodations near the campus with honest reviews.</p><span class="card-link">Find Housing <i class="fas fa-arrow-right"></i></span></a>
+      <a href="more.html#cafes" class="feature-card" data-delay="500"><div class="card-icon teal"><i class="fas fa-map-marker-alt"></i></div><h3>Cafes & Places</h3><p>Discover the best food spots, cafes, and hangout places near CHRIST campus.</p><span class="card-link">Explore Places <i class="fas fa-arrow-right"></i></span></a>
+      <a href="community.html" class="feature-card" data-delay="600"><div class="card-icon purple"><i class="fas fa-comments"></i></div><h3>Student Community</h3><p>Ask questions, share experiences, and connect with the CHRIST student community.</p><span class="card-link">Join Discussion <i class="fas fa-arrow-right"></i></span></a>
+      <a href="events.html" class="feature-card" data-delay="700"><div class="card-icon blue"><i class="fas fa-bullhorn"></i></div><h3>Events & Announcements</h3><p>Stay informed about fests, club events, workshops, and important announcements.</p><span class="card-link">See Events <i class="fas fa-arrow-right"></i></span></a>
+      <a href="more.html#placements" class="feature-card" data-delay="800"><div class="card-icon pink"><i class="fas fa-briefcase"></i></div><h3>Internships & Placements</h3><p>Explore internship opportunities, placement tips, and company reviews from alumni.</p><span class="card-link">Explore <i class="fas fa-arrow-right"></i></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- LATEST UPDATES -->
+<section class="section updates-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Stay Updated</span>
+      <h2>Latest <span class="gradient-text">Announcements</span></h2>
+    </div>
+    <div class="updates-grid">
+      <div class="update-card urgent">
+        <div class="update-badge urgent-badge"><i class="fas fa-exclamation-circle"></i> Urgent</div>
+        <div class="update-meta">May 15, 2026 • Exams</div>
+        <h4>CIA-3 Exam Schedule Released</h4>
+        <p>The CIA-3 internal assessment schedule for all departments has been published. Check your department portal for exact dates and timings.</p>
+        <a href="timetable.html" class="update-link">View Schedule →</a>
+      </div>
+      <div class="update-card event">
+        <div class="update-badge event-badge"><i class="fas fa-star"></i> Event</div>
+        <div class="update-meta">May 18, 2026 • Fest</div>
+        <h4>Blossoms 2026 – Annual Cultural Fest</h4>
+        <p>CHRIST's biggest annual cultural fest is here! Register for events, competitions, and performances. Open to all students.</p>
+        <a href="events.html" class="update-link">Register Now →</a>
+      </div>
+      <div class="update-card placement">
+        <div class="update-badge placement-badge"><i class="fas fa-briefcase"></i> Placement</div>
+        <div class="update-meta">May 14, 2026 • Careers</div>
+        <h4>Infosys Campus Drive – BCA & B.Tech</h4>
+        <p>Infosys is conducting an on-campus hiring drive. Eligible students can register through the placement cell portal before May 20.</p>
+        <a href="more.html" class="update-link">Apply Now →</a>
+      </div>
+      <div class="update-card info">
+        <div class="update-badge info-badge"><i class="fas fa-info-circle"></i> Notice</div>
+        <div class="update-meta">May 13, 2026 • General</div>
+        <h4>Library Timings Extended for Exam Season</h4>
+        <p>The central library will remain open until 10 PM on weekdays and 8 PM on weekends throughout the exam period.</p>
+        <a href="#" class="update-link">Read More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK STRIP -->
+<section class="quick-strip">
+  <div class="container">
+    <div class="strip-items">
+      <a href="notes.html" class="strip-item"><i class="fas fa-book"></i> Sem 1 Notes</a>
+      <a href="notes.html" class="strip-item"><i class="fas fa-book"></i> Sem 2 Notes</a>
+      <a href="notes.html" class="strip-item"><i class="fas fa-book"></i> Sem 3 Notes</a>
+      <a href="pyq.html" class="strip-item"><i class="fas fa-file-alt"></i> BCA PYQs</a>
+      <a href="pyq.html" class="strip-item"><i class="fas fa-file-alt"></i> B.Com PYQs</a>
+      <a href="more.html" class="strip-item"><i class="fas fa-home"></i> Boys Hostel</a>
+      <a href="more.html" class="strip-item"><i class="fas fa-home"></i> Girls Hostel</a>
+      <a href="more.html" class="strip-item"><i class="fas fa-coffee"></i> Cafes</a>
+      <a href="more.html" class="strip-item"><i class="fas fa-briefcase"></i> Internships</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Student Voices</span>
+      <h2>What <span class="gradient-text">Students Say</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Found all my 3rd semester notes here right before the CIA exam. Literally a lifesaver. The community is super helpful too!"</p>
+        <div class="t-author"><div class="t-avatar purple-av">A</div><div><div class="t-name">Arjun Sharma</div><div class="t-role">BCA 3rd Semester</div></div></div>
+      </div>
+      <div class="testimonial-card featured-t">
+        <div class="t-stars">★★★★★</div>
+        <p>"As a fresher, I was so lost. The Fresher Guidance section helped me understand everything from attendance rules to the best mess food! 10/10."</p>
+        <div class="t-author"><div class="t-avatar blue-av">P</div><div><div class="t-name">Priya Menon</div><div class="t-role">B.Com 1st Year</div></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Got my internship lead through this platform! The placement section has real company reviews and tips that actually work."</p>
+        <div class="t-author"><div class="t-avatar pink-av">R</div><div><div class="t-name">Rohan D'Souza</div><div class="t-role">B.Tech Final Year</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-orb"></div>
+  <div class="container">
+    <div class="cta-content">
+      <h2>Ready to Join the <span class="gradient-text">Community?</span></h2>
+      <p>Sign up for free and get access to thousands of notes, PYQs, events, and a supportive student community.</p>
+      <div class="cta-buttons">
+        <a href="login.html#signup" class="btn-primary-lg">Get Started Free <i class="fas fa-arrow-right"></i></a>
+        <a href="community.html" class="btn-ghost-lg">Explore Community</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:.25rem;display:inline-flex"><span class="logo-icon"><i class="fas fa-graduation-cap"></i></span><span class="logo-text">Christ<span class="logo-accent">Students</span></span></a>
+        <p>An unofficial student community platform for CHRIST University students. Share, learn, and grow together.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="notes.html">Notes Sharing</a></li>
+          <li><a href="pyq.html">Previous Year Papers</a></li>
+          <li><a href="timetable.html">Timetable & Exams</a></li>
+          <li><a href="more.html">Internships</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Campus Life</h4>
+        <ul>
+          <li><a href="more.html">Fresher Guidance</a></li>
+          <li><a href="more.html">Hostel & PG Info</a></li>
+          <li><a href="more.html">Cafes & Places</a></li>
+          <li><a href="events.html">Events</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="community.html">Discussion Forum</a></li>
+          <li><a href="login.html">Login / Sign Up</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="disclaimer">⚠️ Unofficial student community platform. Not affiliated with CHRIST University.</div>
+      <div class="copyright">© 2026 ChristStudents. Made with <i class="fas fa-heart" style="color:#a855f7"></i> by students.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="firebase-auth.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

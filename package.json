@@ -1,0 +1,12 @@
+{
+  "name": "christ-students-platform",
+  "version": "1.0.0",
+  "description": "Student community and resources platform for CHRIST University.",
+  "main": "index.html",
+  "scripts": {
+    "start": "lite-server"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}

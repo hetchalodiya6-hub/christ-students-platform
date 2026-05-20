@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Community – Christ Students</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><span class="logo-icon"><i class="fas fa-graduation-cap"></i></span><span class="logo-text">Christ<span class="logo-accent">Students</span></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li><li><a href="notes.html">Notes</a></li><li><a href="pyq.html">PYQs</a></li><li><a href="timetable.html">Timetable</a></li><li><a href="events.html">Events</a></li><li><a href="community.html" class="active">Community</a></li><li><a href="more.html">More ▾</a></li>
+    </ul>
+    <div class="nav-actions"><a href="login.html" class="btn-outline-sm">Login</a><a href="login.html#signup" class="btn-primary-sm">Sign Up</a></div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <h1><i class="fas fa-comments" style="color:var(--purple-light)"></i> Student <span class="gradient-text">Community</span></h1>
+  <p>Ask questions, share experiences, and connect with thousands of CHRIST students.</p>
+</section>
+
+<section class="section" style="padding-top:2rem">
+  <div class="container" style="display:grid;grid-template-columns:1fr 300px;gap:2rem">
+    <div>
+      <!-- New Post Box -->
+      <div style="padding:1.25rem;background:rgba(255,255,255,0.04);border:1px solid rgba(168,85,247,0.2);border-radius:16px;margin-bottom:1.5rem">
+        <textarea id="community-post-text" placeholder="Ask a question or share something with the community…" style="width:100%;background:none;border:none;outline:none;color:var(--text);font-family:Inter,sans-serif;font-size:.9rem;resize:none;min-height:80px"></textarea>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.75rem">
+          <div style="display:flex;gap:.75rem;align-items:center">
+            <span style="font-size:0.82rem;color:var(--text2);"><i class="fas fa-tag"></i> Tag:</span>
+            <select id="community-post-tag" style="background:rgba(255,255,255,0.05);border:1px solid rgba(168,85,247,0.25);color:var(--text2);border-radius:6px;font-size:0.8rem;padding:0.25rem 0.5rem;outline:none;cursor:pointer;font-family:Inter,sans-serif;">
+              <option value="General">General</option>
+              <option value="Study Help">Study Help</option>
+              <option value="Placement">Placement</option>
+              <option value="Fresher">Fresher</option>
+            </select>
+          </div>
+          <button id="btn-post-submit" class="btn-primary-sm" style="cursor:pointer;">Post</button>
+        </div>
+      </div>
+
+      <!-- Posts Feed Container -->
+      <div id="posts-container">
+        <!-- Posts -->
+        <div class="post-card">
+        <div class="post-header">
+          <div class="post-avatar purple-av">A</div>
+          <div><div class="post-author">Aditya Kumar</div><div class="post-time">BCA 3rd Sem • 2 hours ago</div></div>
+          <span style="margin-left:auto;padding:.2rem .6rem;background:rgba(168,85,247,0.1);border-radius:6px;font-size:.72rem;color:var(--purple-light)">Study Help</span>
+        </div>
+        <h4>Anyone have notes for DBMS Unit 3 – Normalization?</h4>
+        <p>My professor skipped a lot of content and the exam is in 3 days. Any help would be appreciated! Also does anyone know if Boyce-Codd NF is in the syllabus?</p>
+        <div class="post-actions">
+          <button class="post-action" data-action="like"><i class="fas fa-heart"></i> <span class="like-count">24</span> Likes</button>
+          <button class="post-action"><i class="fas fa-comment"></i> 8 Replies</button>
+          <button class="post-action"><i class="fas fa-share"></i> Share</button>
+        </div>
+      </div>
+
+      <div class="post-card">
+        <div class="post-header">
+          <div class="post-avatar blue-av">P</div>
+          <div><div class="post-author">Priya Nair</div><div class="post-time">B.Com 2nd Year • 5 hours ago</div></div>
+          <span style="margin-left:auto;padding:.2rem .6rem;background:rgba(59,130,246,0.1);border-radius:6px;font-size:.72rem;color:var(--blue)">General</span>
+        </div>
+        <h4>Best cafes near CHRIST (Bannerghatta Road) for studying?</h4>
+        <p>Looking for quiet cafes with good WiFi and reasonable prices. Currently going to Starbucks but it's getting expensive. Any suggestions from seniors?</p>
+        <div class="post-actions">
+          <button class="post-action" data-action="like"><i class="fas fa-heart"></i> <span class="like-count">41</span> Likes</button>
+          <button class="post-action"><i class="fas fa-comment"></i> 19 Replies</button>
+          <button class="post-action"><i class="fas fa-share"></i> Share</button>
+        </div>
+      </div>
+
+      <div class="post-card">
+        <div class="post-header">
+          <div class="post-avatar pink-av">R</div>
+          <div><div class="post-author">Rohan Verma</div><div class="post-time">B.Tech CSE • 1 day ago</div></div>
+          <span style="margin-left:auto;padding:.2rem .6rem;background:rgba(16,185,129,0.1);border-radius:6px;font-size:.72rem;color:var(--green)">Placement</span>
+        </div>
+        <h4>Infosys InfyTQ prep – tips from someone who just cleared it</h4>
+        <p>Just cleared the Infosys InfyTQ certification. Happy to share tips! Focus on Python, logical reasoning, and the OOP module. DM me if you have specific questions.</p>
+        <div class="post-actions">
+          <button class="post-action" data-action="like"><i class="fas fa-heart"></i> <span class="like-count">87</span> Likes</button>
+          <button class="post-action"><i class="fas fa-comment"></i> 34 Replies</button>
+          <button class="post-action"><i class="fas fa-share"></i> Share</button>
+        </div>
+      </div>
+
+      <div class="post-card">
+        <div class="post-header">
+          <div class="post-avatar" style="background:rgba(245,158,11,0.2);color:var(--orange)">S</div>
+          <div><div class="post-author">Shreya Pillai</div><div class="post-time">BA Psychology • 2 days ago</div></div>
+          <span style="margin-left:auto;padding:.2rem .6rem;background:rgba(245,158,11,0.1);border-radius:6px;font-size:.72rem;color:var(--orange)">Fresher</span>
+        </div>
+        <h4>Fresher here! What's the attendance rule at CHRIST exactly?</h4>
+        <p>I've heard different things – some say 75% some say 85%. What's the actual rule? And does it differ for internals vs semester exams? Please help, I'm confused!</p>
+        <div class="post-actions">
+          <button class="post-action" data-action="like"><i class="fas fa-heart"></i> <span class="like-count">52</span> Likes</button>
+          <button class="post-action"><i class="fas fa-comment"></i> 27 Replies</button>
+          <button class="post-action"><i class="fas fa-share"></i> Share</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Sidebar -->
+    <aside>
+      <div style="padding:1.25rem;background:rgba(255,255,255,0.04);border:1px solid rgba(168,85,247,0.18);border-radius:16px;margin-bottom:1.25rem">
+        <h4 style="margin-bottom:1rem;font-size:.95rem">🔥 Trending Topics</h4>
+        <div style="display:flex;flex-direction:column;gap:.6rem">
+          <a href="#" style="font-size:.85rem;color:var(--purple-light)"># CIA-3 Preparation</a>
+          <a href="#" style="font-size:.85rem;color:var(--text2)"># Infosys Drive 2026</a>
+          <a href="#" style="font-size:.85rem;color:var(--text2)"># Blossoms Fest</a>
+          <a href="#" style="font-size:.85rem;color:var(--text2)"># Hostel Life</a>
+          <a href="#" style="font-size:.85rem;color:var(--text2)"># BCA Notes Sem 3</a>
+        </div>
+      </div>
+      <div style="padding:1.25rem;background:rgba(168,85,247,0.07);border:1px solid rgba(168,85,247,0.2);border-radius:16px">
+        <h4 style="margin-bottom:.5rem;font-size:.95rem">👥 Join the Community</h4>
+        <p style="font-size:.83rem;color:var(--text2);margin-bottom:1rem">2,400+ students already connected. Sign up to post, reply and share.</p>
+        <a href="login.html#signup" class="btn-primary-sm" style="display:block;text-align:center;padding:.6rem">Sign Up Free</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom"><div class="disclaimer">⚠️ Unofficial student community platform. Not affiliated with CHRIST University.</div><div class="copyright">© 2026 ChristStudents</div></div>
+  </div>
+</footer>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="firebase-auth.js"></script>
+<script src="script.js"></script>
+</body></html>

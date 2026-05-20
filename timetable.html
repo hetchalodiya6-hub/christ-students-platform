@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Timetable & Exam Updates – Christ Students</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    .timetable{width:100%;border-collapse:collapse;margin-top:1.5rem;}
+    .timetable th{background:rgba(168,85,247,0.12);padding:.75rem 1rem;text-align:left;font-size:.82rem;color:var(--purple-light);text-transform:uppercase;letter-spacing:.05em;border-bottom:1px solid rgba(168,85,247,0.15);}
+    .timetable td{padding:.75rem 1rem;font-size:.88rem;border-bottom:1px solid rgba(255,255,255,0.04);color:var(--text2);}
+    .timetable tr:hover td{background:rgba(168,85,247,0.04);}
+    .badge-exam{padding:.2rem .6rem;border-radius:6px;font-size:.72rem;font-weight:600;background:rgba(239,68,68,0.15);color:#f87171;}
+    .badge-cia{padding:.2rem .6rem;border-radius:6px;font-size:.72rem;font-weight:600;background:rgba(168,85,247,0.15);color:var(--purple-light);}
+    .badge-holiday{padding:.2rem .6rem;border-radius:6px;font-size:.72rem;font-weight:600;background:rgba(16,185,129,0.15);color:var(--green);}
+  </style>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><span class="logo-icon"><i class="fas fa-graduation-cap"></i></span><span class="logo-text">Christ<span class="logo-accent">Students</span></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li><li><a href="notes.html">Notes</a></li><li><a href="pyq.html">PYQs</a></li><li><a href="timetable.html" class="active">Timetable</a></li><li><a href="events.html">Events</a></li><li><a href="community.html">Community</a></li><li><a href="more.html">More ▾</a></li>
+    </ul>
+    <div class="nav-actions"><a href="login.html" class="btn-outline-sm">Login</a><a href="login.html#signup" class="btn-primary-sm">Sign Up</a></div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <h1><i class="fas fa-calendar-alt" style="color:var(--pink)"></i> Timetable & <span class="gradient-text">Exam Updates</span></h1>
+  <p>Never miss a class or exam. View schedules, exam dates, and important academic deadlines.</p>
+</section>
+
+<section class="section" style="padding-top:2rem">
+  <div class="container">
+    <!-- Countdown Banner -->
+    <div style="padding:1.25rem 1.75rem;background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.2);border-radius:16px;margin-bottom:2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap">
+      <i class="fas fa-exclamation-triangle" style="color:#f87171;font-size:1.2rem"></i>
+      <div>
+        <div style="font-weight:600;color:#f87171">CIA-3 Exams Starting May 20, 2026</div>
+        <div style="font-size:.85rem;color:var(--text2)">Prepare accordingly. Check department notice boards for detailed schedules.</div>
+      </div>
+      <a href="#exam-schedule" class="btn-download" style="margin-left:auto">View Full Schedule →</a>
+    </div>
+
+    <!-- Exam Schedule Table -->
+    <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(168,85,247,0.15);border-radius:16px;overflow:hidden;margin-bottom:2rem">
+      <div style="padding:1.25rem 1.5rem;border-bottom:1px solid rgba(168,85,247,0.1)">
+        <h3 id="exam-schedule" style="font-size:1.1rem;font-weight:600">📅 Academic Calendar – May/June 2026</h3>
+      </div>
+      <div style="overflow-x:auto">
+        <table class="timetable">
+          <thead><tr><th>Date</th><th>Day</th><th>Event</th><th>Type</th><th>Departments</th></tr></thead>
+          <tbody>
+            <tr><td>May 20, 2026</td><td>Wednesday</td><td>CIA-3 Internal Assessments Begin</td><td><span class="badge-cia">CIA</span></td><td>All Departments</td></tr>
+            <tr><td>May 22, 2026</td><td>Friday</td><td>Last date for Assignment Submission</td><td><span class="badge-cia">CIA</span></td><td>BCA, B.Tech</td></tr>
+            <tr><td>May 26, 2026</td><td>Tuesday</td><td>CIA-3 Assessments End</td><td><span class="badge-cia">CIA</span></td><td>All Departments</td></tr>
+            <tr><td>June 2, 2026</td><td>Tuesday</td><td>End Semester Exam Registration Deadline</td><td><span class="badge-exam">Exam</span></td><td>All Departments</td></tr>
+            <tr><td>June 10, 2026</td><td>Wednesday</td><td>End Semester Exams Begin</td><td><span class="badge-exam">Exam</span></td><td>All Departments</td></tr>
+            <tr><td>June 28, 2026</td><td>Saturday</td><td>Last Day of End Semester Exams</td><td><span class="badge-exam">Exam</span></td><td>All Departments</td></tr>
+            <tr><td>July 5, 2026</td><td>Sunday</td><td>Summer Break Begins</td><td><span class="badge-holiday">Holiday</span></td><td>All</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Weekly Timetable Sample -->
+    <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(168,85,247,0.15);border-radius:16px;overflow:hidden">
+      <div style="padding:1.25rem 1.5rem;border-bottom:1px solid rgba(168,85,247,0.1);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+        <h3 style="font-size:1.1rem;font-weight:600">📋 Sample Weekly Timetable – BCA Sem 3</h3>
+        <select style="padding:.4rem .8rem;background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.2);border-radius:8px;color:var(--text);font-family:Inter,sans-serif;cursor:pointer">
+          <option>BCA Sem 3</option><option>BCA Sem 4</option><option>B.Com Sem 2</option>
+        </select>
+      </div>
+      <div style="overflow-x:auto">
+        <table class="timetable">
+          <thead><tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th></tr></thead>
+          <tbody>
+            <tr><td style="color:var(--text);font-weight:500">9–10 AM</td><td>Data Structures</td><td>DBMS</td><td>Data Structures</td><td>Python Lab</td><td>Mathematics</td></tr>
+            <tr><td style="color:var(--text);font-weight:500">10–11 AM</td><td>Mathematics</td><td>Python</td><td>DBMS</td><td>Python Lab</td><td>Data Structures</td></tr>
+            <tr><td style="color:var(--text);font-weight:500">11–12 PM</td><td>Python</td><td>Mathematics</td><td>Computer Networks</td><td>DS Lab</td><td>DBMS</td></tr>
+            <tr><td style="color:var(--text);font-weight:500">12–1 PM</td><td colspan="5" style="text-align:center;color:var(--green)">🍽 Lunch Break</td></tr>
+            <tr><td style="color:var(--text);font-weight:500">2–3 PM</td><td>Computer Networks</td><td>DS Lab</td><td>Python</td><td>Computer Networks</td><td>Value Education</td></tr>
+            <tr><td style="color:var(--text);font-weight:500">3–4 PM</td><td>Value Education</td><td>DS Lab</td><td>Tutorial</td><td>Library</td><td>Sports/CCA</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom"><div class="disclaimer">⚠️ Unofficial student community platform. Not affiliated with CHRIST University.</div><div class="copyright">© 2026 ChristStudents</div></div>
+  </div>
+</footer>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="firebase-auth.js"></script>
+<script src="script.js"></script>
+</body></html>

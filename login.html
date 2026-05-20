@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Login – Christ Students</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>.hidden{display:none!important;}</style>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><span class="logo-icon"><i class="fas fa-graduation-cap"></i></span><span class="logo-text">Christ<span class="logo-accent">Students</span></span></a>
+    <div class="nav-actions" style="margin-left:auto"><a href="index.html" class="btn-outline-sm">← Back to Home</a></div>
+  </div>
+</nav>
+
+<div class="auth-page">
+  <div class="auth-orb1"></div>
+  <div class="auth-orb2"></div>
+  <div class="auth-card">
+    <div style="text-align:center;margin-bottom:1.5rem">
+      <div class="logo-icon" style="width:52px;height:52px;font-size:1.3rem;margin:0 auto .75rem;background:linear-gradient(135deg,var(--purple),var(--pink));border-radius:14px;display:grid;place-items:center"><i class="fas fa-graduation-cap"></i></div>
+      <span class="logo-text" style="font-family:'Space Grotesk',sans-serif;font-size:1.2rem;font-weight:700">Christ<span class="logo-accent">Students</span></span>
+    </div>
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="tab-login" onclick="switchTab('login')">Login</button>
+      <button class="auth-tab" id="tab-signup" onclick="switchTab('signup')">Sign Up</button>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <div id="form-login" class="auth-form">
+      <h2>Welcome back! 👋</h2>
+      <p class="sub">Login to access notes, PYQs, and the community.</p>
+      <div id="login-error" class="auth-message error hidden"></div>
+      <form id="loginForm">
+        <div class="form-group"><label>CHRIST Email or Username</label><input type="email" id="login-email" placeholder="e.g. john.doe@christuniversity.in" required/></div>
+        <div class="form-group"><label>Password</label><input type="password" id="login-password" placeholder="Enter your password" required/></div>
+        <div style="display:flex;justify-content:flex-end;margin-bottom:1rem"><a href="#" id="forgot-password-link" style="font-size:.82rem;color:var(--purple-light)">Forgot password?</a></div>
+        <button type="submit" class="btn-auth">Login <i class="fas fa-arrow-right"></i></button>
+      </form>
+      <div class="auth-divider">or</div>
+      <button type="button" class="btn-google" id="btn-google-login">
+        <i class="fab fa-google" style="color: #ea4335;"></i> Continue with Google
+      </button>
+      <p style="text-align:center;margin-top:1.25rem;font-size:.85rem;color:var(--text2)">Don't have an account? <a href="#" onclick="switchTab('signup')" style="color:var(--purple-light)">Sign up free</a></p>
+    </div>
+
+    <!-- SIGNUP FORM -->
+    <div id="form-signup" class="auth-form hidden">
+      <h2>Join the Community 🎓</h2>
+      <p class="sub">Create your free account and connect with CHRIST students.</p>
+      <div id="signup-error" class="auth-message error hidden"></div>
+      <form id="signupForm">
+        <div class="form-group"><label>Full Name</label><input type="text" id="signup-name" placeholder="Your full name" required/></div>
+        <div class="form-group"><label>CHRIST Email</label><input type="email" id="signup-email" placeholder="yourname@christuniversity.in" required/></div>
+        <div class="form-group"><label>Course</label>
+          <select id="signup-course"><option>Select your course</option><option>BCA</option><option>B.Tech</option><option>B.Com</option><option>BA</option><option>BSc</option><option>MBA</option><option>MCA</option><option>Other</option></select>
+        </div>
+        <div class="form-group"><label>Semester</label>
+          <select id="signup-semester"><option>Select semester</option><option>Sem 1</option><option>Sem 2</option><option>Sem 3</option><option>Sem 4</option><option>Sem 5</option><option>Sem 6</option></select>
+        </div>
+        <div class="form-group"><label>Password</label><input type="password" id="signup-password" placeholder="Create a strong password" required/></div>
+        <button type="submit" class="btn-auth">Create Account 🚀</button>
+      </form>
+      <div class="auth-divider">or</div>
+      <button type="button" class="btn-google" id="btn-google-signup">
+        <i class="fab fa-google" style="color: #ea4335;"></i> Sign up with Google
+      </button>
+      <p style="text-align:center;margin-top:1.25rem;font-size:.85rem;color:var(--text2)">Already have an account? <a href="#" onclick="switchTab('login')" style="color:var(--purple-light)">Login here</a></p>
+    </div>
+  </div>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="firebase-auth.js"></script>
+<script src="script.js"></script>
+<script>
+  const hash = window.location.hash;
+  if (hash === '#signup') switchTab('signup');
+</script>
+</body></html>

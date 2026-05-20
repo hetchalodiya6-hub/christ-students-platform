@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Notes Sharing – Christ Students</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><span class="logo-icon"><i class="fas fa-graduation-cap"></i></span><span class="logo-text">Christ<span class="logo-accent">Students</span></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li><li><a href="notes.html" class="active">Notes</a></li><li><a href="pyq.html">PYQs</a></li><li><a href="timetable.html">Timetable</a></li><li><a href="events.html">Events</a></li><li><a href="community.html">Community</a></li><li><a href="more.html">More ▾</a></li>
+    </ul>
+    <div class="nav-actions"><a href="login.html" class="btn-outline-sm">Login</a><a href="login.html#signup" class="btn-primary-sm">Sign Up</a></div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <h1><i class="fas fa-book-open" style="color:var(--purple-light)"></i> Notes <span class="gradient-text">Sharing</span></h1>
+  <p>Access and share notes for all courses, semesters, and departments at CHRIST University.</p>
+</section>
+
+<section class="section" style="padding-top:2rem">
+  <div class="container">
+    <div style="display:flex;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap">
+      <div style="flex:1;min-width:220px;display:flex;align-items:center;gap:.75rem;background:rgba(255,255,255,0.04);border:1px solid rgba(168,85,247,0.2);border-radius:12px;padding:.6rem 1rem">
+        <i class="fas fa-search" style="color:var(--text2)"></i>
+        <input type="text" placeholder="Search notes…" style="background:none;border:none;outline:none;color:var(--text);font-family:Inter,sans-serif;width:100%"/>
+      </div>
+      <select class="filter-btn active" style="padding:.5rem 1rem;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(168,85,247,0.2);color:var(--text);font-family:Inter,sans-serif;cursor:pointer">
+        <option>All Semesters</option><option>Sem 1</option><option>Sem 2</option><option>Sem 3</option><option>Sem 4</option><option>Sem 5</option><option>Sem 6</option>
+      </select>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="bca">BCA</button>
+      <button class="filter-btn" data-filter="bcom">B.Com</button>
+      <button class="filter-btn" data-filter="btech">B.Tech</button>
+      <button class="filter-btn" data-filter="ba">BA</button>
+      <button class="filter-btn" data-filter="bsc">BSc</button>
+    </div>
+    <div class="resource-grid">
+      <div class="resource-card" data-cat="bca"><div class="resource-card-top"><span class="resource-tag tag-bca">BCA</span><i class="fas fa-file-pdf" style="color:var(--pink)"></i></div><h4>Data Structures – Sem 3</h4><p>Complete handwritten notes covering arrays, linked lists, trees, graphs and sorting algorithms.</p><div class="resource-card-meta"><span><i class="fas fa-user"></i> Ananya K.</span><span><i class="fas fa-download"></i> 234</span></div><a href="#" class="btn-download"><i class="fas fa-download"></i> Download PDF</a></div>
+      <div class="resource-card" data-cat="bcom"><div class="resource-card-top"><span class="resource-tag tag-bcom">B.Com</span><i class="fas fa-file-pdf" style="color:var(--pink)"></i></div><h4>Financial Accounting – Sem 2</h4><p>Detailed notes on journal entries, ledger, trial balance, and final accounts with examples.</p><div class="resource-card-meta"><span><i class="fas fa-user"></i> Rahul M.</span><span><i class="fas fa-download"></i> 189</span></div><a href="#" class="btn-download"><i class="fas fa-download"></i> Download PDF</a></div>
+      <div class="resource-card" data-cat="btech"><div class="resource-card-top"><span class="resource-tag tag-btech">B.Tech</span><i class="fas fa-file-pdf" style="color:var(--pink)"></i></div><h4>Operating Systems – Sem 5</h4><p>Notes on process management, memory management, file systems, deadlock, and synchronization.</p><div class="resource-card-meta"><span><i class="fas fa-user"></i> Priya S.</span><span><i class="fas fa-download"></i> 312</span></div><a href="#" class="btn-download"><i class="fas fa-download"></i> Download PDF</a></div>
+      <div class="resource-card" data-cat="bca"><div class="resource-card-top"><span class="resource-tag tag-bca">BCA</span><i class="fas fa-file-pdf" style="color:var(--pink)"></i></div><h4>DBMS – Sem 4</h4><p>Complete notes on relational model, SQL, normalization, ER diagrams and transaction management.</p><div class="resource-card-meta"><span><i class="fas fa-user"></i> Vijay R.</span><span><i class="fas fa-download"></i> 278</span></div><a href="#" class="btn-download"><i class="fas fa-download"></i> Download PDF</a></div>
+      <div class="resource-card" data-cat="ba"><div class="resource-card-top"><span class="resource-tag tag-ba">BA</span><i class="fas fa-file-pdf" style="color:var(--pink)"></i></div><h4>Political Science – Sem 1</h4><p>Introduction to political theory, Indian Constitution, political ideologies and comparative politics.</p><div class="resource-card-meta"><span><i class="fas fa-user"></i> Sneha P.</span><span><i class="fas fa-download"></i> 145</span></div><a href="#" class="btn-download"><i class="fas fa-download"></i> Download PDF</a></div>
+      <div class="resource-card" data-cat="bcom"><div class="resource-card-top"><span class="resource-tag tag-bcom">B.Com</span><i class="fas fa-file-pdf" style="color:var(--pink)"></i></div><h4>Business Law – Sem 3</h4><p>Notes on Indian Contract Act, Sale of Goods Act, Company Law and Negotiable Instruments Act.</p><div class="resource-card-meta"><span><i class="fas fa-user"></i> Arjun D.</span><span><i class="fas fa-download"></i> 201</span></div><a href="#" class="btn-download"><i class="fas fa-download"></i> Download PDF</a></div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="login.html#signup" class="btn-primary-lg" id="btn-upload-notes">📤 Upload Your Notes</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom"><div class="disclaimer">⚠️ Unofficial student community platform. Not affiliated with CHRIST University.</div><div class="copyright">© 2026 ChristStudents</div></div>
+  </div>
+</footer>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="firebase-auth.js"></script>
+<script src="script.js"></script>
+</body></html>
